@@ -1,0 +1,198 @@
+// What keeps the story easy to follow: where you are and why before every scene, what a big moment means after it, who is talking, and the story so far.
+// BEFORE and AFTER are told by Pemberton Plume, the storyteller. He sits beside the words and talks to the player, never to anybody in the scene: he says "your flamingo", and nobody in the story hears him.
+// BEFORE: [place, what he tells you]. It may only say what the player already knows, and no names the player chose, so that one recording fits everybody.
+export const BEFORE = {
+  'prologue': ['Backyard Pond, summer 1976', 'Oh! Hello there. Yes, you, with the controller. I\'m Pemberton Plume, and I tell this story. Your flamingo can\'t hear me, so this is between us. It lives by a small pond with Nana, who raised it, a best friend, and a voice on the night radio.'],
+
+  'pond.cup1': ['Backyard Pond, that evening', 'Well, would you look at that. Your flamingo\'s very first podium! One more, and Old Greg has to race for the Pond Key. But hush a moment. Something is not right with the bank of that pond.'],
+  'pond.cup2': ['Backyard Pond, the next day', 'Two podiums, just as Greg asked for. Now, he holds the Pond Key, and he means to hand it to Everglow, the company that would like to drain this pond. Rather rude, don\'t you think?'],
+  'pond.cup3': ['Backyard Pond, at breakfast', 'Breakfast time! Toast, tea, and a letter from Everglow for everyone on the street. Watch Nana\'s face when she sees the sign at the top of it.'],
+  'pond.drift': ['Backyard Pond, after the drift trial', 'Did you see that? All the way round the pond, sideways! That was you, mostly. But Nana would like to know where your flamingo learned it.'],
+  'pond.elimination': ['Backyard Pond, that night', 'Here is a sad little business. Everglow is paying the neighbors to move out, and today they raced one another for the moving money.'],
+  'pond.rally': ['Where the creek meets the marsh', 'You followed the creek a long way from home today. Now, the color that is missing from the pond must be going somewhere. Shall we see where?'],
+  'pond.boss.pre': ['Backyard Pond, on the start line', 'Three laps against Old Greg. If you win, your flamingo gets the Pond Key, and Everglow cannot buy its home. If Greg wins, he sells. No pressure, dear player. Well, a little.'],
+  'pond.boss.lost': ['Backyard Pond, after the race', 'Ah. Not this time. But look, nothing is sold yet, and Greg will race again as often as you like. I shall just turn back a page.'],
+  'pond.boss.won': ['Backyard Pond, after the race', 'You did it! Old Greg is beaten, the Pond Key belongs to your flamingo, and without it Everglow cannot buy the pond. I may have done a small dance.'],
+
+  'marsh.arrive': ['Regional Marsh, a few days later', 'Remember Everglow\'s pipe? Your flamingo followed it all the way to this marsh. Swampy Joan is the champion here, and a certain best friend has already signed everybody up. Without reading. Oh dear.'],
+  'marsh.cup1': ['Joan\'s garage, nine days later', 'Nine days later. Your flamingo\'s best friend is working for Joan because of that contract, so here comes a visit, straight from the first podium in the marsh.'],
+  'marsh.cup2': ['Regional Marsh, the next day', 'Two podiums, so now Joan has to race. You and I know that her pumps are what drains the color away. What we did not know is that she doesn\'t like it either.'],
+  'marsh.cup3': ['Regional Marsh, at dusk', 'You won the frog choir\'s very own trophy, so your flamingo went to say thank you. Listen. Hear that? No. Neither do I.'],
+  'marsh.drift': ['Regional Marsh, after the drift trial', 'Joan was watching that drift trial of yours, and it reminded her of somebody. Lean in. This one matters.'],
+  'marsh.elimination': ['Regional Marsh, after the knockout', 'The last bird running, and it was yours! I should tell you that Joan\'s mechanics have been betting on these races. Some of them are now rather poor.'],
+  'marsh.rally': ['The far end of the marsh', 'One free afternoon, two friends, and a very long pipe. They are off to follow the pumps and find out where all that color goes.'],
+  'marsh.boss.pre': ['Regional Marsh, on the start line', 'Here is what this race is for. Beat Joan, and she tears up the contract, and your flamingo\'s best friend can come home. Fingers on the controller, please.'],
+  'marsh.boss.lost': ['Regional Marsh, after the race', 'Oh, that was close. The best friend still has to work for Joan, I\'m afraid. But she will race again whenever you are ready.'],
+  'marsh.boss.won': ['Regional Marsh, after the race', 'You beat Joan, and Joan keeps her word. Now watch page two of that contract. It is about to have a very bad day.'],
+
+  'lagoon.arrive': ['Duke Pelican\'s television studio', 'The pumps feed a tower at the National Lagoon, and the tower belongs to Duke Pelican, champion and television star. So your flamingo went on his show, to ask for the color back.'],
+  'lagoon.nana': ['Nana\'s workshop, the same night', 'Well. Duke has told the whole world that your flamingo is the child of Tony Squawk, the racer everybody blames for the great fire of 1971. Only Nana knows if it is true. Let us go and ask her.'],
+  'lagoon.cup1': ['Backstage at the studio', 'The crowd booed because your flamingo wears Tony\'s number seven. You reached the podium anyway! And somebody\'s best friend has done something about the booing.'],
+  'lagoon.cup2': ['Duke\'s studio, after the show', 'Two podiums, so Duke has to answer. And there is one thing your flamingo wants to know above all: what really happened on the night of the fire?'],
+  'lagoon.cup3': ['The old fire track', 'You may not have noticed, but one of today\'s races was on the track where the fire was, five years ago. Your flamingo noticed. It had never been back.'],
+  'lagoon.drift': ['Duke\'s studio, lights off', 'The studio is dark and the cameras are off. Duke came down to watch your drift trial all by himself. He is quite a different bird, without an audience. Except for you and me.'],
+  'lagoon.elimination': ['Under the television tower', 'While everybody was watching you race, nobody was watching the best friend, who climbed up inside Duke\'s tower to see where the color goes next.'],
+  'lagoon.rally': ['Inside the volcano', 'That rally took you past a crater that is on no map. I have looked. Everglow keeps something down there.'],
+  'lagoon.boss.pre': ['The volcano, live on television', 'Here is the bet, and it\'s live on television. If you win, Duke shows his secret film of the fire. If he wins, your flamingo has to play the villain on his show.'],
+  'lagoon.boss.lost': ['The volcano, after the race', 'So Duke keeps his film, for now. The bet still stands, though, and so does your flamingo. Just about. Try him again.'],
+  'lagoon.boss.won': ['Duke\'s studio, live on air', 'You won the bet! Now Duke has to show it, reel nineteen: the last corner of the 1971 final, on the night the grandstand burned. I would sit down for this one.'],
+
+  'world.arrive': ['The World Federation, up north', 'The film shows that Tony Squawk stopped to save an egg, and that egg was your flamingo. Only Contessa Crane, who runs the World Federation, can clear his name. So, up north we go. Do you have a scarf?'],
+  'world.cup1': ['The Contessa\'s office', 'Your racing has earned your flamingo the right to be heard. While we wait, look at the Contessa\'s shelf. Somebody sends her a music record, one every year.'],
+  'world.cup2': ['Federation Square', 'Two podiums, so the Contessa will hear the case. But somebody else has come to see your flamingo, too. The owner of Everglow. Oh, I don\'t like this bit.'],
+  'world.cup3': ['Your room, late', 'It is late, and everybody ought to be asleep. But nobody knows who sends the Contessa those records, and the best friend has been playing detective.'],
+  'world.drift': ['The frozen square, at night', 'Once upon a time, Tony Squawk promised the Contessa a dance, and he never came. Tonight she saw how you made your flamingo move across the ice.'],
+  'world.elimination': ['The grandstand', 'It is a long way from home, up here in the cold. So here is something warm: two old rivals have come all the way north to cheer.'],
+  'world.rally': ['The mountain road', 'You followed the beams from Duke\'s tower, over the mountains, right to the end. This is where all the stolen color goes. Ready?'],
+  'world.boss.pre': ['Federation Square, on the start line', 'This race is the verdict. If you win, Tony is declared innocent. If you lose, nobody may wear his number seven again. I shall be very quiet now, so you can concentrate.'],
+  'world.boss.lost': ['Federation Square, after the race', 'No verdict today. Between you and me, the Contessa wants you to win this one, so she will let you try again.'],
+  'world.boss.won': ['Federation Square, after the race', 'You won! So now the Contessa has to give her verdict. And something has been puzzling her: a stamp, from a little town called Reedmouth.'],
+  'world.radio': ['A radio station in Reedmouth, 2 a.m.', 'Two in the morning, in Reedmouth. The Contessa\'s records came from here, and so does the radio show your flamingo grew up with. And the host uses the very words that Tony said in the film. Well? Shall we knock?'],
+
+  'apex.arrive': ['Backyard Pond, that same night', 'So, Al from the radio is Tony Squawk, and he is alive! But Phoenix, the owner of Everglow, has just switched off the color, everywhere. The friends you made have all come to the pond.'],
+  'apex.cup1': ['The last camp below the Apex', 'This is the last camp below the Apex. Tony has come along as a coach, and at long last your flamingo can ask him about the night he found an egg.'],
+  'apex.cup2': ['The hall of the Mirrorball', 'Two podiums, so Phoenix has to face your flamingo. He started the fire of 1971. Now he tells us why. You may find it is harder to be angry than you thought.'],
+  'apex.cup3': ['The last camp, before dawn', 'It is not quite morning yet. The final will be on the old fire track, and Tony has not been able to look at it since.'],
+  'apex.drift': ['The last camp, by the fire', 'The Contessa has waited five years for the dance that Tony promised her. Put the controller down for a minute, and just watch.'],
+  'apex.elimination': ['The last camp, behind the cameras', 'Do you remember when Everglow paid Duke? Well, now he is on our side, and he is putting the final on every television there is. For nothing!'],
+  'apex.rally': ['The top of the Apex', 'You climbed all the way to the top, your flamingo and its best friend together. The race against Phoenix is very close now. But first, the view.'],
+  'apex.boss.pre': ['The fire track, on the start line', 'This is the big one, dear player. Whoever is champion of the Apex decides what happens to the Mirrorball, and to all the color inside it. I believe in you. I always have.'],
+  'apex.boss.lost': ['The fire track, after the race', 'Phoenix is still champion, and the world is still gray. But the story does not end on this page, I promise. Tony is on the radio with a tip.'],
+  'apex.boss.won': ['The fire track, after the race', 'You beat Phoenix! Oh, I\'ve dropped my book. Your flamingo is the Apex champion, and may decide what becomes of the Mirrorball.'],
+  'epilogue': ['Backyard Pond, the next morning', 'Good morning! Look, the color is back everywhere. When Phoenix burned out, he left an egg behind. Your flamingo wrapped it in its bib and took it home, just as Tony once did.'],
+  'ticket': ['Backyard Pond, a week later', 'You thought that was the end? So did I! Phoenix has hatched as a chick who remembers nothing, everybody is tidying up after Everglow, and Joan has found something that belongs to your flamingo.'],
+
+  'motel.arrive': ['The Halfway Motel, in the desert', 'Before the fire, somebody left your flamingo at the egg check, and set off on a race round the world. So we are following that road to find them. This is the first town on it.'],
+  'motel.cup1': ['The motel parking lot', 'Would you believe it? The runners of 1971 still come through here, and they still have not stopped. The best friend tried to have a word with them. It did not go well.'],
+  'motel.cup2': ['The motel reception', 'Two podiums, so Rita will race for her guest book. Everybody on this road signs it, so whoever left your flamingo must be in there somewhere.'],
+  'motel.cup3': ['Outside room twelve', 'The egg check ticket says number twelve. And look, the motel has a room twelve, too. Your flamingo could not walk past it. Could you?'],
+  'motel.drift': ['By the giant shrimp', 'By the giant shrimp, a quiet word with Rita. She saw how you took that corner. Somebody else used to take it just the same way.'],
+  'motel.elimination': ['Behind the motel', 'Now who is this, coming down the road in a caravan? It\'s Nana! And she has brought Sunny, the chick who used to be Phoenix.'],
+  'motel.rally': ['The oldest part of the road', 'This is the oldest part of the road, and everybody who ran past here left footprints. Look down. One pair seems rather familiar.'],
+  'motel.boss.pre': ['The desert road, on the start line', 'If you win this one, Rita opens the guest book, and your flamingo finds out who left it at the Apex. So, no yawning.'],
+  'motel.boss.lost': ['The Halfway Motel, after the race', 'The guest book stays shut for now. Still, Rita is happy to have everybody for another night. The beds are lumpy, but kind.'],
+  'motel.boss.won': ['The motel reception, after the race', 'You beat Rita! She is fetching the guest book, and she is opening it at the summer of the fire. Lean closer. I\'m leaning, too.'],
+
+  'tour.meet': ['On the Long Way Round', 'You signed your flamingo up for a Grand Tour, a race through many worlds. But somebody has spread a very large sheet of paper right across the start line.'],
+
+  'motel.tour': ['The Halfway Motel, after the Grand Tour', 'You ran through the folds in Marguerite\'s map, and you came home on the podium. She has her pens out already. Mind the ink.'],
+
+  'front.tour': ['The Old Front, after the Grand Tour', 'That was your second run through the folds. But this time, something came out behind your flamingo. Don\'t look round. All right, look.'],
+
+  'city.tour': ['Low Town, after the Grand Tour', 'Three pages drawn! Now, where is Marguerite? Ah. Up on the roofs, of course, looking for the next one.'],
+
+  'light.tour': ['Lighthouse Point, after the Grand Tour', 'Marguerite is drawing by the light of the great lamp. And you and I still don\'t know why that map was folded so badly.'],
+
+  'edge.tour': ['The Edge of the Map, after the Grand Tour', 'You have run every fold there is. So now, for the first time since the fire, Marguerite can lay the whole map out flat. Stand back a little.'],
+
+  'front.arrive': ['The Old Front, an army post office', 'Your flamingo\'s mother is alive! She signs with an M, and she has been running round the world since the fire. In that first year, she sent a letter from this very post office.'],
+  'front.cup1': ['Behind the pigeon loft', 'Long ago, the Major fought the geese on this spot. Behind the pigeon loft, the best friend has found out something about him.'],
+  'front.cup2': ['The post office', 'Two podiums, so the Major will race for the letter. He has carried it in his pocket for five years. Imagine that. Five years!'],
+  'front.cup3': ['The sorting room', 'The runners cannot stop, so they throw in their mail as they go past. Somebody has to sort it all, and the best friend was foolish enough to offer.'],
+  'front.drift': ['The trenches, after the drift trial', 'The Major is very strict about rules, and he was watching you slide sideways through his trenches. Best to stand up straight for this.'],
+  'front.elimination': ['The parade ground', 'A visitor! Old Greg has come all this way, and it turns out that he and the Major have met before.'],
+  'front.rally': ['The top of the hill', 'Here we are at the top of the hill. From up here you can see the whole road, and every single runner on it.'],
+  'front.boss.pre': ['The hill, on the start line', 'If you win, the Major finally hands over the letter from your flamingo\'s mother. Five years late, but still. Let\'s go and get it.'],
+  'front.boss.lost': ['The hill, after the race', 'The letter stays in the Major\'s pocket tonight. He is sorry about it, really. The next race is tomorrow.'],
+  'front.boss.won': ['The post office, after the race', 'You beat the Major! And so, after five years, a letter is delivered to the right address. Do you have a tissue? I have brought two.'],
+
+  'city.arrive': ['Low Town, on the roofs', 'Here is the sad part. The mother keeps running because somebody told her that her egg was lost in the fire. That was the Night Owl, who keeps the clock and the official book of the race. He lives up here.'],
+  'city.cup1': ['A rooftop cafe', 'A little cafe, high up on the roofs. The best friend has been asking the neighbors about the Owl. They have been worried about him.'],
+  'city.cup2': ['Under the great clock', 'Two podiums, so the Owl has to answer the question. Why did he write down that your flamingo was lost?'],
+  'city.cup3': ['Duke\'s van, on the roof', 'Is that a van, on a roof? It is. Duke has come to town with his cameras, to film the race clock.'],
+  'city.drift': ['A quiet roof', 'The Contessa has come to town as well. A quiet roof, and an old story. Long ago, the Owl used to work for her.'],
+  'city.elimination': ['A roof, late', 'Tony has something on his mind tonight. He carried your flamingo away from the fire just before its mother came back. Let him say it.'],
+  'city.rally': ['The highest roof', 'This is the highest roof of them all. The runners came through the city tonight, and your flamingo\'s mother was among them.'],
+  'city.boss.pre': ['The roofs, on the start line', 'If you win, the Owl must correct his book: number twelve was never lost. And then, at last, the runners can be told the truth.'],
+  'city.boss.lost': ['The roofs, after the race', 'The book stays as it is, for now. But the Owl will be here again tomorrow night, and so, I think, will you.'],
+  'city.boss.won': ['Under the great clock, after the race', 'You beat the Owl! He is opening his book to put it right, and to look up who handed in egg number twelve. Oh, this is it.'],
+
+  'light.arrive': ['Lighthouse Point', 'So your flamingo has two parents. There\'s Mae, who is still running, and there\'s Lou, who stopped at this lighthouse five years ago. He doesn\'t know who has just come to his door.'],
+  'light.cup1': ['The lighthouse kitchen', 'Your flamingo has not found the words yet to tell Lou that it is his child. Words are hard. I should know. But Lou has noticed something himself.'],
+  'light.cup2': ['The lighthouse kitchen', 'Two podiums, and a promise to keep. Your flamingo has brought the egg check ticket. It is going to tell him now. Hold my wing.'],
+  'light.cup3': ['The lighthouse steps', 'Lou has not met Sunny yet. Sunny, who used to be Phoenix, whose fire split this family. Oh, I do hope this goes well.'],
+  'light.drift': ['The lamp room', 'Joan has come to repair the great lamp. But she has been watching something other than the lamp. She has been watching Lou.'],
+  'light.elimination': ['The lighthouse kitchen', 'Nana raised your flamingo, and Lou is its father. They are sitting in the same kitchen, and this is the first time they talk about it.'],
+  'light.rally': ['The cliffs', 'From these cliffs, the road runs on to the very edge of the world. And once every year, Mae comes past this spot.'],
+  'light.boss.pre': ['The cliffs, on the start line', 'Your flamingo\'s mother is the fastest runner alive. Lou wants to know if you are quick enough to catch her. So you\'ll have to pass him first.'],
+  'light.boss.lost': ['The cliffs, after the race', 'Not quite fast enough to catch Mae. Not yet! Lou will race again tomorrow, and I happen to know he\'s enjoying it.'],
+  'light.boss.won': ['The lighthouse, after the race', 'You passed him! And I\'ve never seen anybody so pleased to lose. Your flamingo is ready to go after its mother, and Lou has something to give it.'],
+
+  'edge.arrive': ['The Edge of the Map', 'This is the edge of the map. The mother has to come past here, but she never stops for anybody. So everyone you met on the way has come to help you catch her.'],
+  'edge.cup1': ['On the rim', 'There! Did you see her? Your flamingo has just seen its mother for the first time. It took about one second.'],
+  'edge.cup2': ['The camp on the rim', 'Two podiums, so your flamingo may start right next to Mae. The race is tomorrow, and there is not much sleeping going on.'],
+  'edge.cup3': ['Joan\'s truck', 'The runners never stopped, because their finish line burned down. Now, Joan has a truck, a hammer, and an idea.'],
+  'edge.drift': ['The camp on the rim', 'Rita has never left her motel before in all her life. And look, Old Greg has kept her a seat. Shh. Pretend we\'re not here.'],
+  'edge.elimination': ['The camp on the rim', 'The Owl and the Major, working together! They have found a way to tell all of the runners that they can come home.'],
+  'edge.rally': ['Where the road ends', 'The last evening before the race. Two friends are looking over the edge of the world. You helped them get here, you know.'],
+  'edge.boss.pre': ['On the rim, running', 'This is it. Your flamingo is running right next to its mother. She has no idea who it is, and she will not stop to find out. So don\'t let go.'],
+  'edge.boss.lost': ['On the rim, after the race', 'She pulled away again. But the road goes round, dear player, and she always comes back. So shall we.'],
+  'edge.boss.won': ['On the rim, side by side', 'You caught her! You really caught her. Now your flamingo has to make her understand who it is.'],
+  'finish': ['Backyard Pond, some days later', 'Joan has built the new finish line at your flamingo\'s own pond. All the runners of 1971 are on their way to it. And so is one small family.'],
+  'homecoming': ['Backyard Pond, that evening', 'The ticket said, back by supper. It took five years, but they made it. Thank you for bringing them home, dear player. I\'ll leave you to it.'],
+
+  'crib.in': ['Your place, late', 'It is the night before a big race, and your flamingo cannot sleep. But its best friend is at the door, with a video game. A game inside a game! How clever.'],
+  'crib.clue': ['Your place, after the match', 'That was a fine match of Beak Ops. Now somebody is looking at the list of best players. Have you read it? You should read it.'],
+  'crib.known': ['Your place, after the match', 'Another fine match of Beak Ops. The best player signs with three letters, and by now you and I both know who that is.'],
+  'crib.again': ['Your place, late', 'Home for the night, before another big race. There is a knock at the door. It can only be one bird.'],
+};
+/** What a big moment means, said plainly once it has happened. */
+export const AFTER = {
+  'tour.meet': 'So the portals are folds in Marguerite\'s map, and there is a Grand Tour in every town on this road. Finish on the podium, and she learns more about where the runners go.',
+  'city.tour': 'Did you catch that? Somebody runs through every fold there is, every year. But never through the one that leads back to the Apex.',
+  'edge.tour': 'So all of the folds come out at the edge of the map. And that is where the runners of the Long Way Round can be found.',
+  'prologue': 'So that is the plan, dear player. Reach two cup podiums, then beat Greg for the Pond Key. Without the key, Everglow cannot have your flamingo\'s home.',
+  'pond.cup1': 'Isn\'t that something? Color comes out of the ground when birds run. But somebody is taking it away, and what\'s left behind is gray.',
+  'pond.boss.won': 'The pond cannot be sold now. But its color is still draining through Everglow\'s pipe, and Nana knows who that number seven belonged to. Both answers wait in the marsh.',
+  'marsh.arrive': 'Ten years! That is how long the best friend has to work for Joan, unless you beat her. Two podiums first, and then you may race her.',
+  'marsh.drift': 'So Tony Squawk was the greatest racer of them all. And everybody believes that he started the fire at the Apex, in 1971. Remember that name.',
+  'marsh.boss.won': 'The best friend is free, and the marsh has its color back. That number seven was Tony Squawk\'s, and Nana was his mechanic! As for the stolen color, it goes to Duke\'s television tower. So that\'s where we go next.',
+  'lagoon.nana': 'So your flamingo is not Tony\'s child. He was a stranger, who saved it from the fire. Nana made up the story about the reeds to keep it safe. Now let us prove that Tony did not start it.',
+  'lagoon.cup2': 'Duke has a film that can prove who started the fire. Beat him, and he shows it to everybody. You know what to do.',
+  'lagoon.boss.won': 'Tony was innocent! He gave up the race to save an egg, and somebody in Everglow boots lit the fire. So next, we take that film to the Contessa, who can clear his name.',
+  'world.cup2': 'So those were the boots from the film. Phoenix owns Everglow, and he started the fire. But he seems to be fading, and he is using the stolen color to stay alight.',
+  'world.radio': 'Al Batross was Tony all along! He hid behind the radio to protect your flamingo. But now Phoenix has taken all the color in the world, and he keeps it at the Apex.',
+  'apex.arrive': 'Here is the rule. Whoever is champion of the Apex decides about the Mirrorball. So you have to beat Phoenix. But first, two podiums.',
+  'apex.cup2': 'Every phoenix burns out, comes back, and forgets everybody. Phoenix was so afraid of it that he lit the fire, and then he stole the color, just to keep burning.',
+  'apex.boss.won': 'The Mirrorball is broken, and every pond and marsh and creek gets its color back. Phoenix has burned out at last. He will hatch again, without his memories.',
+  'ticket': 'So here is a new question for you and me. Who left your flamingo at the egg check? They think their egg was lost, and they are still running. We are going to find them.',
+  'motel.boss.won': 'Your flamingo has a mother! She signs with an M, she is one of the runners, and she wrote a letter. Next stop, the pigeon post.',
+  'front.boss.won': 'She came back for her egg, and the Night Owl told her that nothing was left of it. He got it wrong, dear player. So wrong. Next stop, the Owl.',
+  'city.boss.won': 'The parents are Mae, number forty-one, and Lou, number forty. Mae is still running. But Lou stopped at Lighthouse Point, so that is where we go first.',
+  'light.cup2': 'The two halves of the ticket fit. Lou is your flamingo\'s father, and now he knows it. No, I\'m not crying. It\'s the sea air.',
+  'light.boss.won': 'Lou is coming along, and Sunny looks after the light. Now there is only one bird left to catch.',
+  'edge.arrive': 'You cannot call her, and you cannot stop her. But reach two podiums, and your flamingo may start right beside her.',
+  'edge.boss.won': 'She knows who your flamingo is. And they are all going home now, to the finish line she has been looking for, all this time.',
+};
+/** Who is who, under the name. What you find out about somebody changes it: the last line whose scene you have seen counts. */
+export const ROLES = {
+  buddy: [['', 'Your best friend']], nana: [['', 'Raised you'], ['marsh.boss.won', 'Raised you. Used to be Tony Squawk\'s mechanic']],
+  greg: [['', 'Champion of the Backyard Pond'], ['pond.boss.won', 'Former pond champion, now a friend']], joan: [['', 'Champion of the marsh, runs the pumps for Everglow'], ['marsh.boss.won', 'Mechanic, now a friend']],
+  duke: [['', 'Champion of the lagoon, television star'], ['lagoon.boss.won', 'Television star, now a friend']], contessa: [['', 'Head of the World Federation'], ['world.boss.won', 'Head of the World Federation, now a friend']],
+  phoenix: [['', 'Owner of Everglow']], wayward: [['', 'Drew the map of the Long Way Round']], crumple: [['', 'Of Crumple\'s Shortcuts'], ['atlas.5.won', 'Used to sell shortcuts']], radio: [['', 'The late-night radio host'], ['world.radio', 'Your coach, on the radio']], al: [['', 'The late-night radio host'], ['world.radio', 'Saved you from the fire. Now your coach']], tony: [['', 'The racer everybody blamed, in 1971']],
+  chick: [['', 'Used to be Phoenix, hatched again']], rita: [['', 'Runs the Halfway Motel']], homer: [['', 'Runs the pigeon post']], owl: [['', 'Keeps the clock and the official book']],
+  lou: [['', 'Keeps the lighthouse'], ['light.cup2', 'Your father']], mae: [['', 'Runner number forty-one, your mother']],
+};
+/** The story so far, a paragraph a chapter. Each is only shown once its chapter is over. */
+export const RECAP = [
+  'Everglow, a big company, wanted to drain your home and build a disco on it. You beat Old Greg for the Pond Key and stopped the sale. Greg gave you the scorched number seven you were found in.',
+  'Everglow was pumping the color out of the ground. {buddy} signed a bad contract to get you into the marsh races, and you won it back from Swampy Joan. She switched off the pumps. The number seven was Tony Squawk\'s, the racer blamed for the great fire of 1971.',
+  'Duke Pelican told the world that you were Tony\'s child. You are not: Tony found you as an egg in the burning grandstand and saved you. You beat Duke, and his secret film showed that somebody in Everglow boots lit the fire.',
+  'You beat the Contessa, and she declared Tony innocent. Then you found him alive: he was Al Batross, the radio host, talking to you every night. The one who lit the fire was Phoenix, the owner of Everglow. He took all the color in the world up to the Apex.',
+  'Phoenix was afraid of burning out and forgetting everybody, so he burned stolen color to keep going. You beat him, broke the Mirrorball and gave the color back. He burned out and hatched again as a chick called Sunny. Then Joan found an egg check ticket: somebody had left you at the Apex and meant to come back.',
+  'You followed the Long Way Round, a race round the world that never ended, because its finish line burned down. Rita\'s guest book showed that your mother is one of the runners. She signs with an M.',
+  'Major Pidgeon gave you the letter your mother wrote after the fire. She had come back for you, but the timekeeper told her that nothing was left of her egg. So she kept running.',
+  'The Night Owl had been asleep and wrote down a guess. You beat him and he corrected his book. Your parents are Mae, who is still running, and Lou, who stopped at a lighthouse.',
+  'You found Lou, and the two halves of the ticket fit together. He raced you to see if you were fast enough to catch your mother. You were.',
+  'You caught Mae and hummed the song she used to hum to your egg. Joan built a new finish line at your pond, all the runners came home, and everybody sat down to supper.',
+];
+const XMAS = [
+  'Ooh, a present! This is a little Christmas story on the side, just for you. It has nothing to do with the races, so put your feet up.',
+  'Merry Christmas, dear player! Here is a small story from a long winter evening. No racing in it at all. Is that cocoa? Lovely.',
+  'Another present! You do have good friends in here. A Christmas story, then, and nothing you need to remember for later.',
+];
+export const before = (id) => BEFORE[id] ?? (id.startsWith('xmas.') ? ['A present', XMAS[[...id].reduce((n, c) => n + c.charCodeAt(0), 0) % XMAS.length]] : null);
+/** Everything Pemberton says, for recording: [voice, text]. */
+export const TELLER = 'x-tale';
+export const tellerLines = () => [...Object.values(BEFORE).map((b) => b[1]), ...Object.values(AFTER), ...XMAS].map((t) => [TELLER, t]);
+export const roleOf = (seen, who) => ROLES[who]?.findLast(([id]) => !id || seen(id))?.[1] ?? '';

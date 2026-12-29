@@ -1,0 +1,177 @@
+// What Peregrine Velvet says in Murder Most Fowl. He was the greatest actor of his age, died on this very stage in the middle of a bow, and has refused to leave it for two hundred years. He adores an audience, a pause, and above all himself.
+// Mortimer Crane, the butler, still reads a question whenever Velvet has no recording of it. Players name their own birds, so nobody is ever called by name.
+import { READS } from './fowlBank.js';
+export const HOST = 'x-velvet', BUTLER = 'x-mortimer';
+const all = (L) => L.map((t) => [HOST, t]);
+/** The first of each list is recorded first, in case the credits run out. */
+export const FOWL = {
+  f_hello: all([
+    'Good evening, my doomed little darlings! I am Peregrine Velvet. Actor. Legend. Corpse.',
+    'Lights! Curtain! Screaming! Welcome to Feathermoor Manor, I am your host, and also your ghost.',
+    'Oh, a full house! I have not had one of those since my funeral. And that was mostly creditors.',
+    'You came! And in those outfits! Never mind, the dark is very forgiving.',
+    'I died on this very stage, darlings, in the middle of a bow. The reviews were the best I ever had.',
+    'Do come in, do sit down, do not touch the soup. Peregrine Velvet, at your service, and in your walls.',
+  ]),
+  f_case: all([
+    'His Lordship is dead! Murdered! At midnight! Oh, I could not have staged it better myself. One of the portraits did it.',
+    'Five portraits, one murderer, and not one decent haircut among them. Who did it, with what, and in which room?',
+    'Poor, poor Lordship. Struck down in his prime. Well. In his slippers.',
+    'Somebody in a golden frame has done a very bad thing. And I do not only mean the paintwork.',
+  ]),
+  f_rules: all([
+    'Answer well, and I whisper you a clue. Answer badly, and we visit one of my favorite rooms. Oh, I do hope you are terrible.',
+    'The rules, darlings! Be clever, and live. Be wrong, and be entertaining.',
+    'Right answers earn a clue. Wrong answers earn a scene of your very own. Usually a short one.',
+  ]),
+  f_ask: all([
+    'Question time! Shoulders back, beaks up, and do try to look intelligent.',
+    'Here comes another. I wrote it in my own blood. It ran out, so the ending is in jam.',
+    'I once forgot my line in front of a king. He laughed so hard that he abdicated.',
+    'My last co-star was a skeleton. Lovely fellow. No stage presence, but what a frame.',
+    'They say I chewed the scenery. Nonsense. I nibbled.',
+    'Next question! The last bird who missed it is now a lovely footstool.',
+    'I have played Hamlet four hundred times. The skull asked for a different partner.',
+    'Do you hear that dripping? That is either the roof or the accountant.',
+    'Being dead is marvelous for the figure. I have not gained an ounce since the funeral.',
+    'I would walk you through it, but I would only walk through you.',
+    'The butler wanted to ask this one. I told him to go and polish something.',
+    'I had a beauty mark once. It left me for a younger face.',
+    'Concentrate! I have seen brighter candles at the bottom of a well.',
+    'Some hosts have cue cards. I have cue corpses.',
+    'I am told the walls have ears. The kitchen has the rest.',
+    'I did my own stunts, you know. Once.',
+    'Did you know that ghosts cannot sit down? Two hundred years of standing ovations, and all of them mine.',
+    'My dressing room had a star on the door. And a chalk outline on the floor.',
+    'Somebody described my voice as velvet. It was me. I described it that way.',
+    'The critics said that I would never be forgotten. They also said that it was a threat.',
+    'A little question, a little dread, a little lip balm. That is all one needs.',
+    'I asked the mirror who is the fairest of them all. It has been covered with a sheet ever since.',
+    'If at first you do not succeed, the exit is through the crypt.',
+    'I was buried with my costumes. All ninety trunks. The other graves complained.',
+    'Do hurry. I am not getting any younger. I am not getting any older either. It is terribly confusing.',
+    'Knowledge is power, darlings, and there has been a power cut.',
+    'I once haunted a library. I was asked to leave. Quietly.',
+    'My understudy has been waiting for two hundred years. Good evening, Gerald. Still no.',
+    'The bats are booked until dawn, so we may as well go on.',
+    'I hope that you studied. I also hope that you did not. I am a complicated man.',
+  ]),
+  f_right: all([
+    'Correct! Look at you, with your little brain, all lit up.',
+    'Yes! Bravo! I would throw roses, but they are holding up the ceiling.',
+    'Right you are. I am proud. I am furious. I contain multitudes.',
+    'Oh, well done. I had already ironed my mourning cape.',
+    'Correct, and in that light, too! You have never looked more alive. Enjoy it.',
+    'You knew that? What a perfectly useful waste of a youth.',
+    'A right answer! The house is grinding its teeth. That is the noise in the pipes.',
+    'Marvelous. Take a clue, take a bow, take a step back from the trapdoor.',
+    'Yes, yes, very clever. Nobody likes a show-off. Except me. I adore them.',
+    'Correct! Now do it with your eyes closed. No? They will be closed soon enough.',
+  ]),
+  f_wrong: all([
+    'Wrong! Oh, thank heavens. I got dressed for this.',
+    'Wrong, darling, but with such confidence! Follow me.',
+    'Oh, sweet pea. No. This way, and mind the stains.',
+    'Incorrect! Finally, some theater.',
+    'I have heard better answers from the wallpaper. And it peels.',
+    'No, no, a thousand times no. But I do love the attitude.',
+    'That was so wrong that the portraits looked away.',
+    'Wrong! Somebody hold my pearls. No, somebody closer to the door.',
+    'Well, that is a choice. A brave one. A last one, perhaps.',
+    'If looks could kill, I would be a suspect. But a wrong answer will do nicely.',
+    'Oh, you poor feather-brained treasure. Come along, your room is ready.',
+    'Not even close! I felt a draft, and it was coming from your head.',
+  ]),
+  f_all: all([
+    'All of you were right? Then what am I supposed to do with all this lava?',
+    'Everybody knew it. How dreadful. I had rehearsed a scream.',
+    'Not one mistake! This is a murder mystery, darlings, not a book club!',
+    'Perfect answers. I have never been so bored, and I once spent a decade in an urn.',
+  ]),
+  f_none: all([
+    'All of you! Wrong! Together! It is like a ballet!',
+    'Nobody knew it! Oh, this is my birthday and my deathday at once.',
+    'A clean sweep! Everybody follow me, and hold wings. It is cozy, and then it is not.',
+    'Not one of you! I must sit down. I cannot sit down. I am a ghost. The joy, however, is real.',
+  ]),
+  f_safe: all([
+    'You survived. Fine. I was not even looking.',
+    'Alive! All of you! I shall have to eat the buffet myself.',
+    'Oh, bravo. I had my handkerchief out and everything.',
+    'You lived? In that outfit? Miracles do happen.',
+    'Saved! How very inconvenient for the plot.',
+    'Applause for the living. Not too loud. It wakes the others.',
+  ]),
+  f_hurt: all([
+    'And puff! There goes a candle. So atmospheric.',
+    'Ooh, that will leave a mark. I would wear it with a brooch.',
+    'Ouch! Do that again, but this time find your light.',
+    'What a scream! Lovely tone. A little more from the chest.',
+    'One candle less. You look better in the dark, darling. Everybody does.',
+    'I have seen that go worse. Once. We do not go into that room any more.',
+    'Walk it off. If you can still find both feet.',
+    'That was pain, darling. Use it. Use it in your art.',
+  ]),
+  f_dead: all([
+    'And scene! Oh, that was a death. I have goosebumps, and I have not got skin.',
+    'Dead! And the feathers! Everywhere! It is like a pillow fight at the opera.',
+    'The last candle is out. Welcome to the company, darling. We rehearse at midnight.',
+    'Gone too soon. Well. Gone about when I expected.',
+    'They died as they lived. Slightly late, and very surprised.',
+    'A beautiful corpse! Nobody move. No, you may not move either.',
+    'Ashes to ashes, fluff to fluff. Next!',
+    'I give that death a nine. You looked straight at the audience.',
+  ]),
+  f_ghost: all([
+    'You are a ghost now. It is not the end. It is a costume change.',
+    'Ghosts may still answer, darlings. Two right ones, and I will let you have your body back. I have ironed it.',
+    'Come and stand by me. We shall be fabulous, transparent, and slightly damp.',
+  ]),
+  f_back: all([
+    'Back from the dead! Oh, the drama! I did that once. The insurance was furious.',
+    'She lives! He lives! Somebody lives! I cannot tell, I am crying.',
+    'Risen again! Put some rouge on, darling, you look like a candle.',
+    'A comeback! And not even a farewell tour first.',
+  ]),
+  p_goblets: all(['A toast, my darlings! Four goblets, one of them poisoned, and all of them mine. Do bring them back.', 'Drink up! One of these is a killer vintage.', 'I do love a dinner party. Somebody always leaves early.']),
+  p_floor: all(['Watch my feet, darling, and then dance it yourself. Miss a step, and you are in the cellar.', 'It is choreography! Left, right, and mind the bottomless pit.', 'I was a dancer, too. Light as a feather. Now lighter.']),
+  p_blade: all(['The pendulum! She is the only one here with a sharper tongue than mine. Stop her right on the line.', 'Timing, darlings! It is everything in comedy, and rather more in here.', 'A little off the top? She does not do a little.']),
+  p_bats: all(['Count the shrimp before the bats do. They are terrible at sharing, and worse at numbers.', 'The bats left their supper. Count it quickly, or be the dessert.']),
+  p_sums: all(['Arithmetic. The most frightening room in the house. I cannot even watch.', 'The accountant died over these sums. I read them. I understand.']),
+  p_keys: all(['Two keys are twins. Find them, before the ceiling comes down to help.', 'Find the pair, darling. The ceiling is lowering itself to your level.']),
+  p_coffins: all(['Pick a coffin, one bird in each. I sleep on the left, and I do not cuddle.', 'Bedtime! Satin lining, solid oak, and a lid that sticks.', 'Try one on! They are very slimming.']),
+  p_mirror: all(['The mirror says everything backward. I said, you look wonderful. Work it out.', 'Last letter first, darlings. I have nothing against mirrors. They have nothing with me in it.']),
+  p_portrait: all(['One of these pictures is not like the others. It is looking at you. I can tell, I am jealous.', 'Find the odd one out. In my family, that was me.']),
+  p_bells: all(['Listen to the bells, darlings. They are ringing for you, and they want the tune back.', 'Remember how they ring! I had perfect pitch. They pitched me off the balcony.']),
+  f_half: all(['Intermission! Refreshments are in the hall. Do not drink the refreshments.', 'Halfway to dawn, and some of you still have a pulse. We shall talk about that.', 'The second act! That is when everybody dies. It is not personal, it is structure.']),
+  f_clue: all(['A clue! It is on your phone. Hide it. Trust nobody. Not even me. Especially not me.', 'I have put a little something in your notebook. No, it is not a spider. This time.', 'Psst. Look at your phone. Now look innocent. No. More innocent than that.', 'A clue for the clever ones! The others may enjoy the wallpaper.']),
+  f_accuse: all(['Dawn is near! It is time to point a wing at somebody, and to do it with flair!', 'The big accusation! Gasp when I gasp. Who was it, with what, and where?', 'Now, my detectives! Name the murderer. And remember, it is always the one you invited.']),
+  f_culprit: all(['And the murderer of Feathermoor Manor... oh, I love a pause... is...', 'Would the guilty one please step out of the frame, and into the spotlight?', 'It was... wait for it... wait for it... oh, I could do this for hours.']),
+  f_solved: all(['Solved! Oh, you magnificent little bloodhounds! I am weeping. It goes straight through the floor.', 'You did it! Justice! Triumph! And I still have not been paid.', 'The case is closed. Like a coffin, but with a happier crowd.']),
+  f_unsolved: all(['Nobody knew? The murderer is taking a bow! Do you know how rare that is?', 'Unsolved! Oh well. The murderer sends regards, and will see you all at breakfast.', 'Not one of you! His Lordship is spinning in his grave. We could connect him to the lights.']),
+  f_seance: all(['Hold wings, close your eyes, and peek. Everybody peeks. That is what a seance is for.', 'Spirits! Are you there? Yes, I know that I am here. I meant the other ones.', 'Knock once for yes, and twice for no. And Gerald, stop knocking.']),
+  f_grim: all(['The storm has got in, and my hair has given up. From now on, every mistake costs two candles!', 'Two candles for every mistake now, darlings. I call it the final act discount.']),
+  f_prizes: all(['Awards! I have won eleven of these. I have also stolen eleven of these.', 'And now, the honors! Please keep your speeches short. Your lives were.']),
+  f_drum: all(['Drum roll! No, that was thunder. Even better.', 'Hush! The house is about to confess, and she projects beautifully.', 'And the next piece of the puzzle... oh, I have chills. I always have chills.', 'Silence! Dramatic silence! Not that dramatic, somebody breathe.', 'Now, lean in. Closer. Not that close, you will fall through me.']),
+  f_candles: all(['Let us count the candles. I do love a birthday, especially a last one.', 'Whose candles are still burning? Two hundred for each, and none for the drips.']),
+  f_run: all(['The front door is open, and the dark is hungry! Run, my darlings! Run, and use your arms, it reads better from the balcony!', 'One corridor, one door, and the dark right behind you. This is my favorite part. It is nobody else\'s.']),
+  f_step: all(['What belongs, and what does not? Quickly, the dark can count, too.', 'Faster! The dark has been lifting weights.', 'Do not look back! I looked back. That is how one gets a career in haunting.', 'Knees up, darlings! Beaks forward! Smile, somebody might survive!', 'Oh, it is close behind you. It is so close that I can smell it. It smells of old curtains.', 'Sort them, step up, stay alive. In that order.', 'I would help you, but I have money on the dark.', 'Which of these belong? Think with your feet!']),
+  f_dark: all(['The dark has got somebody! Oh, it did not even chew.', 'And swallowed! Never turn your back on a corridor.', 'Gone! Into the dark! I hope they packed a cardigan.', 'That one was a slow walker and a quick snack.']),
+  f_steal: all(['A ghost has stolen a body! Oh, how rude. Oh, how brilliant!', 'Body snatched! It happens to the best of us, and it never fits.', 'Look at that! In with the ghost, out with the tenant.']),
+  f_out: all(['Out of the door! Into the sunshine! Ugh. Sunshine.', 'Free! Somebody made it! I am thrilled, and a little bit lonely.', 'Escaped! Come back soon. No, truly. Nobody ever does.']),
+  f_shut: all(['And the door falls shut. Everybody stays! Oh, I have so many monologues.', 'Nobody got out! Dinner is at eight, and so is the rest of eternity.']),
+  f_bye: all(['And curtain! You were a wonderful audience. Most of you were wonderful corpses.', 'Good night, my darlings! Leave the lights on. Not for me. For whatever is behind me.', 'Take a bow! Lower! I died doing that, so not too low.', 'Goodbye, goodbye! Tell your friends. Tell your enemies first.']),
+};
+/** How it sounds: the lines from the grave are deep and slow, the ones on the run are shaken, and everything else has the hall and a second, ghostly Velvet around it (audio/ghost.js). */
+const DOOM = ['f_dead', 'f_culprit', 'f_drum', 'f_grim', 'f_dark', 'f_shut'], SHAKEN = ['f_run', 'f_step', 'f_none', 'f_steal'], MOOD = new Map(Object.entries(FOWL).flatMap(([k, L]) => L.map(([, t]) => [t, DOOM.includes(k) ? 'doom' : SHAKEN.includes(k) ? 'shaken' : 'ghost'])));
+export const moodOf = ([v, t]) => (v === HOST ? MOOD.get(t) ?? 'ghost' : '');
+const tail = (t) => (/[.!?…]$/.test(t) ? t : `${t}.`), asks = (q, who = HOST) => [who, tail(q)];
+/** Every line, the ones that matter most first, and then every question he can ask. */
+export const fowlLines = () => { const L = Object.values(FOWL), out = []; for (let i = 0; i < Math.max(...L.map((l) => l.length)); i++) for (const l of L) if (l[i]) out.push(l[i]); return [...out, ...READS.map((q) => asks(q))]; };
+/** What the butler has recorded: every question, for as long as Velvet has not. */
+export const butlerLines = () => READS.map((q) => asks(q, BUTLER));
+/** What belongs to this moment. Nothing new during a film without a line of its own, so whatever he is saying goes on. */
+export function fowlCue(s, once) {
+  if (s.phase === 'countdown') return []; if (s.phase === 'done') return [once('f_bye')]; if (s.stage === 'hello') return [once('f_hello')];
+  return (s.step1.cue ?? []).map((c) => (typeof c === 'string' ? once(FOWL[c] ? c : `f_${c}`) : asks(c[1]))).filter(Boolean);
+}
